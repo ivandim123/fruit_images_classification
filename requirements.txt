@@ -1,0 +1,7 @@
+kagglehub==0.3.11
+matplotlib==3.10.1
+numpy==2.2.5
+Pillow==11.2.1
+scikit_learn==1.6.1
+tensorflow==2.19.0
+google.colab==0.0.1a2
